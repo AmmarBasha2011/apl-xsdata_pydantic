@@ -3,7 +3,7 @@
  "package": "xsdata_pydantic",
  "version": "1.0.0",
  "title": "مكتبة xsdata_pydantic للغة APL",
- "description": "مكتبة xsdata_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة xsdata_pydantic.",
+ "description": "ربط مخطّطات XML بنماذج pydantic بأسماء عربية: التحليل والكتابة.",
  "entry": "xsdata_pydantic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
